@@ -38,13 +38,20 @@ Settings → API key. Any OpenAI-compatible endpoint works:
 | Field | Default |
 |---|---|
 | Base URL | `https://openrouter.ai/api/v1` |
-| Model | `meta-llama/llama-3.3-70b-instruct:free` |
+| Model | `nvidia/nemotron-3-ultra-550b-a55b:free` |
 
 You can also point it at `https://api.openai.com/v1` with `gpt-4o-mini`. The key stays in your browser and is never included in exports.
 
 ### Deploy
 
-Pushes to `main` build and publish to GitHub Pages via `.github/workflows/deploy.yml` (enable **Settings → Pages → Source: GitHub Actions** once).
+The live site is served from the committed `docs/` folder (GitHub Pages, branch `main`, path `/docs`):
+
+```bash
+npm run build:pages   # build + copy dist/ to docs/
+git add docs && git commit -m "deploy" && git push
+```
+
+`.github/workflows/deploy.yml` is included for accounts that have GitHub Actions enabled (Settings → Pages → Source: GitHub Actions).
 
 ### Credits & license
 

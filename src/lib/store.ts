@@ -12,7 +12,7 @@ const initial: AppState = {
   lang: 'so',
   profile: emptyProfile,
   items: {},
-  ai: { key: '', base: 'https://openrouter.ai/api/v1', model: 'meta-llama/llama-3.3-70b-instruct:free' },
+  ai: { key: '', base: 'https://openrouter.ai/api/v1', model: 'nvidia/nemotron-3-ultra-550b-a55b:free' },
 }
 
 function load(): AppState {
